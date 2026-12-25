@@ -1,0 +1,9 @@
+# Minimal Supabase CLI config. Hosted settings (sign-ups, email, SMTP) are changed in the dashboard,
+# see docs/SETUP.md.
+project_id = "inner-world-portal"
+
+[functions.admin-add-participant]
+verify_jwt = true
+
+[functions.admin-delete-participant]
+verify_jwt = true
